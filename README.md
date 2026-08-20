@@ -7,6 +7,8 @@ browser — no server, no `yt-dlp`, no account, no paywall.
 It adds a bar directly under the player: pick a quality, tick subtitles if you
 want them, hit Download.
 
+![Square Downloader below the YouTube player](docs/hero.png)
+
 ---
 
 ## 100% open source
@@ -46,6 +48,45 @@ grep -rohE 'https?://[a-zA-Z0-9._/-]+' extension/*.js | sort -u
   seconds out of an hour-long video takes seconds
 - **Save as…** — choose the destination instead of using the default folder
 - **Format** — "Fast" (VP9 in mp4, no re-encoding) or H.264 for older players
+
+## What it looks like
+
+### The bar
+
+Sits in the page under the player — always visible, never covering the video
+controls.
+
+![The Square Downloader bar](docs/bar.png)
+
+### Quality picker
+
+Every quality the video actually offers, with real resolution, frame rate and
+file size read from the player's own format table. Nothing is greyed out, and
+nothing costs money.
+
+![Quality list showing 2160p through 144p and audio](docs/qualities.png)
+
+### Options
+
+Save as…, clip range, and an H.264 toggle for older players.
+
+![Overflow menu](docs/menu.png)
+
+### Progress, in place
+
+Downloads report inside the bar itself rather than in a separate floating panel.
+Here a clipped 8-second range has just finished.
+
+![A completed download shown in the bar](docs/progress.png)
+
+### Dark theme
+
+Follows YouTube's own theme.
+
+![Dark theme](docs/dark.png)
+
+<sub>Screenshots use <a href="https://peach.blender.org/">Big Buck Bunny</a>
+(© Blender Foundation, <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a>).</sub>
 
 ## Recommended: Brave, or an ad blocker
 
